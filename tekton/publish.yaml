@@ -73,7 +73,7 @@ spec:
   steps:
 
   - name: container-registry-auth
-    image: cgr.dev/chainguard/crane:latest-dev@sha256:d7ab22df95b5a8690c2869200ce2ed7eeb642684dccdb82c4a02838ac841881e
+    image: cgr.dev/chainguard/crane:latest-dev@sha256:0867cb5567da7c9a8df32b7b38ab2f5acf2c845b7129c2d7e39a88ec73120c4e
     script: |
       #!/bin/sh
       set -ex
@@ -92,7 +92,7 @@ spec:
       cp ${DOCKER_CONFIG} /workspace/docker-config.json
 
   - name: create-ko-yaml
-    image: cgr.dev/chainguard/go:latest-dev@sha256:db5fd22b714032b054bf3de5e9d4f4a6d0321adc0682e1d10edd8f6f53a41901
+    image: cgr.dev/chainguard/go:latest-dev@sha256:e504b1b314d6f8b277e75f00ad13eb330100d8f74e446ecfb20af29916963c51
     script: |
       #!/bin/sh
       set -ex
@@ -231,7 +231,7 @@ spec:
         ${PRESERVE_IMPORT_PATH} > /workspace/built_images
 
   - name: tag-images
-    image: cgr.dev/chainguard/crane:latest-dev@sha256:d7ab22df95b5a8690c2869200ce2ed7eeb642684dccdb82c4a02838ac841881e
+    image: cgr.dev/chainguard/crane:latest-dev@sha256:0867cb5567da7c9a8df32b7b38ab2f5acf2c845b7129c2d7e39a88ec73120c4e
     script: |
       #!/bin/sh
       set -ex
